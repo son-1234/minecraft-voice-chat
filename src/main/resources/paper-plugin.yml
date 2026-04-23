@@ -1,0 +1,6 @@
+name: voice_chat
+version: '${version}'
+
+main: son.voiceChat.Main
+api-version: '26.1.2'
+load: POSTWORLD
